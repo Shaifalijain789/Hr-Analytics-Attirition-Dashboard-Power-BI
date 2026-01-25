@@ -1,12 +1,12 @@
 # Hr Analytics Attirition Dashboard
 
-## Project Overview
+## Overview
 
 This project focuses on analyzing employee attrition using HR analytics to help organizations understand why employees leave, identify high-risk groups, and take proactive steps to improve employee retention.
 
 An interactive dashboard is built to track key HR metrics related to attrition across age, gender, education, job roles, salary slabs, and years at company.
 
-## Project Objectives
+## Objectives
 
 * Analyze overall employee attrition rate
 * Identify key factors contributing to attrition
@@ -59,7 +59,7 @@ Highest attrition seen in:
  * Maximum attrition occurs during the initial years of employment.
  * Attrition stabilizes as tenure increases.
 
-**Conclusion**
+## Conclusion
 
 * The dashboard reveals that younger employees, those in lower salary slabs, and certain technical and sales roles are more prone to attrition.
 * Early career dissatisfaction and compensation appear to be major contributing factors.
